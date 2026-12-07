@@ -1,0 +1,31 @@
+python run.py \
+  --method Arbormark \
+  --model qwen3b \
+  --data mbppplus \
+  --language python \
+  --n_samples 1 \
+  --no_repeat_ngram_size 0 \
+  --prefix_length 0 \
+  --gamma 0.5 \
+  --delta 1.0 \
+  --hash_key 15485863 \
+  --z_threshold 10.0 \
+  --skipping_rule all_pl \
+  --watermark_on_pl False \
+  --output_dir ./outputs/example_arbormark
+
+python run.py \
+  --method STONE \
+  --model qwen3b \
+  --data mbppplus \
+  --language python \
+  --n_samples 1 \
+  --no_repeat_ngram_size 0 \
+  --prefix_length 1 \
+  --gamma 0.5 \
+  --delta 1.0 \
+  --hash_key 15485863 \
+  --z_threshold 10.0 \
+  --skipping_rule all_pl \
+  --watermark_on_pl False \
+  --output_dir ./outputs/example_stone
